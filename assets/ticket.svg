@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r=".8" fill="#95c1c3"/>
+    </pattern>
+    <path id="ticket" d="M38 35h124q5 0 5 5v23a7 7 0 0 0 0 14v23q0 5-5 5H38q-5 0-5-5V77a7 7 0 0 0 0-14V40q0-5 5-5Z"/>
+  </defs>
+  <rect width="200" height="140" fill="#eaf5f4"/>
+  <rect width="200" height="140" fill="url(#grid)" opacity=".65"/>
+  <g stroke="#327573" stroke-width="1.6">
+    <use href="#ticket" transform="rotate(8 100 70) translate(0 3)" fill="#b1d7d5"/>
+    <g transform="rotate(-10 100 70)">
+      <use href="#ticket" fill="#f8fdfc"/>
+      <path d="M33 48v-8q0-5 5-5h124q5 0 5 5v8Z" fill="#508f92"/>
+      <path d="M132 36v67" stroke-dasharray="2.5 4"/>
+      <path d="M52 84h20l3-4V63q0-6-13-6T49 63v17Z" fill="#cee7e6"/>
+      <rect x="53" y="64" width="18" height="10" rx="2" fill="#fcffff"/>
+      <path d="M62 64v10m-5 10-6 7m16-7 6 7m-20-2h18M59 61h6m-11 18h2m12 0h2"/>
+      <path d="M86 62h32m-32 6h23M86 83h32" fill="none"/>
+      <g fill="white">
+        <circle cx="87" cy="83" r="3"/>
+        <circle cx="102" cy="83" r="3"/>
+        <circle cx="117" cy="83" r="3" fill="#508f92"/>
+      </g>
+      <path d="M141 58v36m3-36v36m10-36v36"/>
+      <path d="M149 58v36" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
